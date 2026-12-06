@@ -99,20 +99,6 @@ $ echo $CURRENT_STATUS
 CONTINUOUSLY_LEARNING
 ```
 
----
-## ◈ REPOSITORY NAVIGATION
-
-One place to explore everything I'm learning, building, and documenting.
-
-Welcome to my repository collection. This interactive repository explorer brings my projects, learning resources, technical notes, and practical labs together in one organized tree.
-
-Browse through folders, expand topics, and explore the files to discover the different areas of my technical journey.
-
-Explore the repository tree below — every folder opens a new part of my work.
-
-
-
-
 
 
 ---
