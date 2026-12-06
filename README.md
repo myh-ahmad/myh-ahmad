@@ -111,11 +111,6 @@ Browse through folders, expand topics, and explore the files to discover the dif
 Explore the repository tree below — every folder opens a new part of my work.
 
 
-[repository-index.html](https://github.com/user-attachments/files/35903113/repository-index.html)
-
-
-<img width="1533" height="755" alt="Screenshot From 2026-12-05 10-00-13" src="https://github.com/user-attachments/assets/fb059400-ea39-48ff-a816-ed7af5ecaf59" />
-
 
 
 
