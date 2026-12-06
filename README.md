@@ -72,11 +72,11 @@ I'm particularly interested in **Blue Team operations and defensive security**.
 ## ◈ LEARNING PATH
 
 - [x] IT Fundamentals
-- [x] Starting with Operating Systems
+- [x] Starting with Cybersecurity Fundamentals
+- [ ] Cybersecurity Fundamentals
 - [ ] Windows Administration
 - [ ] Linux Administration
 - [ ] Computer Networking
-- [ ] Cybersecurity Fundamentals
 - [ ] Blue Team & Defensive Security
 - [ ] Security Monitoring & Analysis
 
